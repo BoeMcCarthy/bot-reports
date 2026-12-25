@@ -1,8 +1,8 @@
-- Uploaded: 2026-12-24 21:17 UTC
+- Uploaded: 2026-12-25 00:17 UTC
 - Bot service: active
-- Last check-in: 2026-12-24 21:13 UTC
-- Account now: $99,999.36, drawdown 0.00%
-- Errors in the last 24 hours: 0
+- Last check-in: 2026-12-25 00:15 UTC
+- Account now: $99,999.28, drawdown 0.00%
+- Errors in the last 24 hours: 1
 
 # Nightly review 2026-12-24
 
