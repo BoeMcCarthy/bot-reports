@@ -1,32 +1,32 @@
-- Uploaded: 2026-12-29 00:17 UTC
+- Uploaded: 2026-12-29 03:17 UTC
 - Bot service: active
-- Last check-in: 2026-12-29 00:15 UTC
+- Last check-in: 2026-12-29 03:16 UTC
 - Account now: $99,997.63, drawdown 0.00%
 - Errors in the last 24 hours: 0
 
-# Nightly review 2026-12-28
+# Nightly review 2026-12-29
 
 **Decision:** trend rule has fixed settings: nothing to tune
 
 **Live permission:** withheld (latest backtest failed: return beats buy-and-hold)
 
-## Paper experiment, day 5 of 21
+## Paper experiment, day 6 of 21
 
-- Account: $99,997.94 (-0.00% since the start), worst drawdown -0.00%
+- Account: $99,997.63 (-0.00% since the start), worst drawdown -0.00%
 - Holding: all cash
 - Time offline so far: 0.0 hours
-- Test orders filled in the last 7 days: 20
+- Test orders filled in the last 7 days: 24
 
-- BTC/USD: $49,250.89, -11.7% from its 50-day average, -28.5% from its 100-day average, -27.9% from its 200-day average
-- ETH/USD: $1,577.80, -4.1% from its 50-day average, -23.8% from its 100-day average, -22.5% from its 200-day average
+- BTC/USD: $48,968.41, -11.3% from its 50-day average, -28.5% from its 100-day average, -28.3% from its 200-day average
+- ETH/USD: $1,573.21, -3.6% from its 50-day average, -23.6% from its 100-day average, -22.7% from its 200-day average
 
 | Same days, simulated | Return |
 |---|---|
 | Trend rule, BTC + ETH | +0.00% |
 | Trend rule, BTC | +0.00% |
 | Trend rule, ETH | +0.00% |
-| Just holding BTC | +3.95% |
-| Just holding ETH | +3.38% |
+| Just holding BTC | +3.35% |
+| Just holding ETH | +3.08% |
 
 Trades in the last 7 days:
 
@@ -41,7 +41,7 @@ Trades in the last 7 days:
 - 30d: -0.00%, worst drawdown -0.00%
 - Orders in 24h: {'filled': 4, 'refused': 0, 'unknown': 0}
 - Errors in 24h: 0
-- Average slippage over 30 days: 3.9 bps on 23 fills
+- Average slippage over 30 days: 3.8 bps on 27 fills
 
 ## Problems and changes
 
@@ -89,17 +89,17 @@ Trades in the last 7 days:
 
 # Backtest: FAILED, live trading refused
 
-Unseen data only, 2020-12-29 to 2026-12-27, costs included.
+Unseen data only, 2020-12-30 to 2026-12-28, costs included.
 
 | | System | Buy and hold |
 |---|---|---|
-| Return | +53.9% | +98.5% |
-| Sharpe | 0.79 | 0.18 |
-| Worst drawdown | -11.7% | -79.0% |
+| Return | +53.8% | +96.3% |
+| Sharpe | 0.79 | 0.17 |
+| Worst drawdown | -11.7% | -79.1% |
 
-Trades: 348. Return at double costs: +45.6%.
+Trades: 345. Return at double costs: +45.4%.
 
-Holding each: BTC/USD +81.6%, ETH/USD +115.4%. Average share invested: 14%.
+Holding each: BTC/USD +78.4%, ETH/USD +114.3%. Average share invested: 13%.
 
 ## Go-live checks
 
@@ -116,18 +116,18 @@ Holding each: BTC/USD +81.6%, ETH/USD +115.4%. Average share invested: 14%.
 
 | Fold | Period | System | Buy and hold | Worst DD | Trades |
 |---|---|---|---|---|---|
-| 1 | 2020-12-29 to 2021-12-28 | +19.7% | +246.5% | -6.1% | 58 |
-| 2 | 2021-12-29 to 2022-12-28 | -5.7% | -67.8% | -5.8% | 34 |
-| 3 | 2022-12-29 to 2023-12-28 | +16.3% | +113.5% | -7.0% | 69 |
-| 4 | 2023-12-29 to 2024-12-27 | +14.0% | +68.2% | -9.7% | 75 |
-| 5 | 2024-12-28 to 2025-12-27 | +3.1% | -9.5% | -8.0% | 74 |
-| 6 | 2025-12-28 to 2026-12-27 | -0.2% | -45.3% | -6.2% | 38 |
+| 1 | 2020-12-30 to 2021-12-29 | +19.2% | +231.9% | -6.3% | 55 |
+| 2 | 2021-12-30 to 2022-12-29 | -5.4% | -66.2% | -5.7% | 34 |
+| 3 | 2022-12-30 to 2023-12-29 | +15.7% | +108.1% | -7.0% | 69 |
+| 4 | 2023-12-30 to 2024-12-28 | +14.9% | +73.7% | -9.7% | 75 |
+| 5 | 2024-12-29 to 2025-12-28 | +2.8% | -10.9% | -8.0% | 74 |
+| 6 | 2025-12-29 to 2026-12-28 | -0.2% | -45.6% | -6.2% | 38 |
 
 ## By regime
 
 | Regime | Share of time | Log return |
 |---|---|---|
-| calm | 15% | +0.122 |
-| ranging | 63% | +0.072 |
+| calm | 15% | +0.128 |
+| ranging | 63% | +0.065 |
 | volatile | 19% | +0.227 |
 | crash | 3% | +0.010 |
